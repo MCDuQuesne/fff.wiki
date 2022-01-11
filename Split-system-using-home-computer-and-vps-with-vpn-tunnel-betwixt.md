@@ -9,7 +9,7 @@ I went with default port and dns settings, and named the client computer home. o
 	[Interface]
 	Address = 10.7.0.2/24
 	DNS = 8.8.8.8
-	PrivateKey = iAf6TUB41a6qGk8TMY4z1C3sB9pX0GBks=
+	PrivateKey = iAf6TU7kHp1CyioSVz5rTXy3mCnuQ8Z/9pX0GBks=
 
 	[Peer]
 	PublicKey = UHyEr/pXKgMQRYg4u3IsC+2gfns69X8P+qsDnGI36sXc=
