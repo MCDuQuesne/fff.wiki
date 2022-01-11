@@ -19,13 +19,13 @@ I went with default port and dns settings, and named the client computer home. o
 	PersistentKeepalive = 25
 
 Then on the home computer
-   sudo apt install wireguard
+    sudo apt install wireguard
 Once installed, then paste the configuration information from earlier into /etc/wireguard/wg0.conf
-   sudo nano /etc/wireguard/wg0.conf
+    sudo nano /etc/wireguard/wg0.conf
 Now you should be able to bring up the vpn tunnel with
-   sudo systemctl start wg-quick@wg0
+    sudo systemctl start wg-quick@wg0
 and set it to start automatically on boot with 
-   sudo systemctl enable wg-quick@wg0
+    sudo systemctl enable wg-quick@wg0
 
 Now that the tunnel is up, proceed with normal install on the home computer. When you get to the edit production.yaml section, 2 important changes for the IP address needed reference the Address field in the early configuration information.
 for the listen: section
